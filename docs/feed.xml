@@ -4,7 +4,31 @@
     <title>Filtered Travel Deals — Amsterdam, Rotterdam, Error Fare</title>
     <link>https://example.com/</link>
     <description>Travel deals containing Amsterdam, Rotterdam or error fare.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 15:24:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:51:26 +0000</lastBuildDate>
+    <item>
+      <title>Flights from Amsterdam to Madeira for €110</title>
+      <link>https://yelmair.com/goedkope-vliegtickets-vanaf-amsterdam-naar-madeira</link>
+      <guid isPermaLink="true">https://yelmair.com/goedkope-vliegtickets-vanaf-amsterdam-naar-madeira</guid>
+      <pubDate>Wed, 23 Dec 2026 20:21:00 +0000</pubDate>
+      <description>Fly from Amsterdam to Madeira for €110 (roundtrip with easyJet in economy class)</description>
+      <category>Yelmair</category>
+    </item>
+    <item>
+      <title>Flights from Amsterdam to Tirana for €138</title>
+      <link>https://yelmair.com/goedkope-vliegtickets-vanaf-amsterdam-naar-tirana</link>
+      <guid isPermaLink="true">https://yelmair.com/goedkope-vliegtickets-vanaf-amsterdam-naar-tirana</guid>
+      <pubDate>Wed, 23 Dec 2026 19:45:00 +0000</pubDate>
+      <description>Fly from Amsterdam to Tirana for €138 (roundtrip with Transavia in economy class)</description>
+      <category>Yelmair</category>
+    </item>
+    <item>
+      <title>Flights from Amsterdam to Sal for €208</title>
+      <link>https://yelmair.com/goedkope-vliegtickets-vanaf-amsterdam-naar-sal</link>
+      <guid isPermaLink="true">https://yelmair.com/goedkope-vliegtickets-vanaf-amsterdam-naar-sal</guid>
+      <pubDate>Wed, 23 Dec 2026 19:20:00 +0000</pubDate>
+      <description>Fly from Amsterdam to Sal for €208 (roundtrip with easyJet in economy class)</description>
+      <category>Yelmair</category>
+    </item>
     <item>
       <title>Flights from Amsterdam to Fuerteventura for €102</title>
       <link>https://yelmair.com/goedkope-vliegtickets-vanaf-amsterdam-naar-fuerteventura</link>
