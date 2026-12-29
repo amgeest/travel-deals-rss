@@ -4,7 +4,31 @@
     <title>Filtered Travel Deals — Amsterdam, Rotterdam, Error Fare</title>
     <link>https://example.com/</link>
     <description>Travel deals containing Amsterdam, Rotterdam or error fare.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 04:22:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:57:43 +0000</lastBuildDate>
+    <item>
+      <title>Vliegtickets van Amsterdam naar Berlijn voor €60</title>
+      <link>https://yelmair.com/goedkope-vliegtickets-vanaf-amsterdam-naar-berlijn</link>
+      <guid isPermaLink="true">https://yelmair.com/goedkope-vliegtickets-vanaf-amsterdam-naar-berlijn</guid>
+      <pubDate>Tue, 29 Dec 2026 11:30:00 +0000</pubDate>
+      <description>Vlieg van Amsterdam naar Berlijn voor €60 (retour)</description>
+      <category>Yelmair</category>
+    </item>
+    <item>
+      <title>Vliegtickets van Amsterdam naar Praag voor €60</title>
+      <link>https://yelmair.com/goedkope-vliegtickets-vanaf-amsterdam-naar-praag</link>
+      <guid isPermaLink="true">https://yelmair.com/goedkope-vliegtickets-vanaf-amsterdam-naar-praag</guid>
+      <pubDate>Tue, 29 Dec 2026 11:29:00 +0000</pubDate>
+      <description>Vlieg van Amsterdam naar Praag voor €60 (retour)</description>
+      <category>Yelmair</category>
+    </item>
+    <item>
+      <title>Rixos Premium Magawish: all-inclusive error fare!</title>
+      <link>https://www.vakantiepiraten.nl/vakanties/rixos-premium-magawish-hurghada-egypte-all-inclusive</link>
+      <guid isPermaLink="true">https://www.vakantiepiraten.nl/vakanties/rixos-premium-magawish-hurghada-egypte-all-inclusive</guid>
+      <pubDate>Tue, 29 Dec 2026 08:50:00 +0000</pubDate>
+      <description>Ahoy Piraat!Update 12:21 uur: niet meer te boeken ❌ STOP ALLES! We hebben een regelrechte ERROR FARE gespot en niet zomaar eentje... Het gaat om het waanzinnige, ultra-luxe 5★ Rixos Premium Magawish Suites &amp; Villas in Hurghada! Normaal gesproken betaal je voor dit absolute tophotel de absolute hoofdprijs (duizenden euro&#x27;s per persoon), maar door een zeldzame prijsfout vlieg je er nu voor een fractie van het normale bedrag naartoe.Je vertrekt op 18 mei 2027 voor een heerlijke zonvakantie van 8 dagen, inclusief retourvluchten, transfers én een verblijf op basis van luxe all-inclusive. Privéstrand, gigantische lagunezwembaden, à-la-carterestaurants en cocktails op wereldniveau. Bij dit soort error fares telt elke seconde: wacht niet met overleggen, maar check direct of de prijs nog live staat! 👇Let op: misschien zijn er nog meerdere data beschikbaar! De eerdere data van 1 juni is helaas niet meer te boeken</description>
+      <category>VakantiePiraten</category>
+    </item>
     <item>
       <title>Winteractie 🥶 Goedkope vluchten naar IJsland!</title>
       <link>https://www.vakantiepiraten.nl/vluchten/goedkope-vluchten-naar-ijsland</link>
@@ -62,14 +86,6 @@
       <category>Fly4Free Netherlands</category>
     </item>
     <item>
-      <title>Vliegtickets van Amsterdam naar Mauritius voor €545</title>
-      <link>https://yelmair.com/goedkope-vliegtickets-vanaf-amsterdam-naar-mauritius</link>
-      <guid isPermaLink="true">https://yelmair.com/goedkope-vliegtickets-vanaf-amsterdam-naar-mauritius</guid>
-      <pubDate>Thu, 24 Dec 2026 11:22:00 +0000</pubDate>
-      <description>Vlieg van Amsterdam naar Mauritius voor €545 (retour)</description>
-      <category>Yelmair</category>
-    </item>
-    <item>
       <title>Vliegtickets van Amsterdam naar Madeira voor €110</title>
       <link>https://yelmair.com/goedkope-vliegtickets-vanaf-amsterdam-naar-madeira</link>
       <guid isPermaLink="true">https://yelmair.com/goedkope-vliegtickets-vanaf-amsterdam-naar-madeira</guid>
@@ -99,22 +115,6 @@
       <guid isPermaLink="true">https://yelmair.com/goedkope-vliegtickets-vanaf-amsterdam-naar-fuerteventura</guid>
       <pubDate>Wed, 23 Dec 2026 11:24:00 +0000</pubDate>
       <description>Vlieg van Amsterdam naar Fuerteventura voor €102 (retour)</description>
-      <category>Yelmair</category>
-    </item>
-    <item>
-      <title>Vliegtickets van Amsterdam naar Manila voor €540</title>
-      <link>https://yelmair.com/goedkope-vliegtickets-vanaf-amsterdam-naar-manila</link>
-      <guid isPermaLink="true">https://yelmair.com/goedkope-vliegtickets-vanaf-amsterdam-naar-manila</guid>
-      <pubDate>Wed, 23 Dec 2026 10:52:00 +0000</pubDate>
-      <description>Vlieg van Amsterdam naar Manila voor €540 (retour)</description>
-      <category>Yelmair</category>
-    </item>
-    <item>
-      <title>Vliegtickets van Amsterdam naar Bali voor €579</title>
-      <link>https://yelmair.com/goedkope-vliegtickets-vanaf-amsterdam-naar-bali</link>
-      <guid isPermaLink="true">https://yelmair.com/goedkope-vliegtickets-vanaf-amsterdam-naar-bali</guid>
-      <pubDate>Wed, 23 Dec 2026 10:41:00 +0000</pubDate>
-      <description>Vlieg van Amsterdam naar Bali voor €579 (retour)</description>
       <category>Yelmair</category>
     </item>
     <item>
@@ -435,14 +435,6 @@
       <guid isPermaLink="true">https://www.fly4free.com/flight-deals/europe/direct-flights-from-amsterdam-to-curacao-e405/</guid>
       <pubDate>Thu, 29 Oct 2026 14:00:38 +0000</pubDate>
       <description>Trade grey skies for turquoise bays, warm Caribbean evenings and colorful waterfront streets. With non-stop flights from Amsterdam to Curaçao from €405 return, this is an easy way to turn winter into a proper tropical break.</description>
-      <category>Fly4Free Netherlands</category>
-    </item>
-    <item>
-      <title>Well-rated 4🌟 Four Elements Hotel Amsterdam for €66/double</title>
-      <link>https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-amsterdam-e66/</link>
-      <guid isPermaLink="true">https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-amsterdam-e66/</guid>
-      <pubDate>Tue, 27 Oct 2026 15:00:55 +0000</pubDate>
-      <description>Looking for an affordable city break in the Netherlands? The Four Elements Hotel Amsterdam is worth checking out! This well-rated 4-star hotel offers an attractive accommodation deal for travellers who want to explore Amsterdam while keeping their hotel budget under control.</description>
       <category>Fly4Free Netherlands</category>
     </item>
     <item>
